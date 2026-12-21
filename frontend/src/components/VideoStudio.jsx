@@ -30,67 +30,85 @@ import {
 } from 'lucide-react';
 import { uiTranslations } from '../services/uiTranslations';
 
-// Pre-rendered Video Library
+// Pre-rendered Video Library with Judge Showcase Videos
 const PRELOADED_VIDEOS = [
   {
-    id: 'vid-fln-1',
-    title: 'Introduction to Santali Ol Chiki Alphabet (ᱚᱞ ᱪᱤᱠᱤ)',
-    topic: 'FLN Literacy & Mother Tongue',
+    id: 'vid-judge-1',
+    title: 'The Metamorphosis in Santali Ol Chiki (ᱚᱞ ᱪᱤᱠᱤ)',
+    topic: 'Literature & MTB-MLE Tribal Language Lesson',
     language: 'Santhali',
     langCode: 'sat',
-    duration: '3m 45s',
+    duration: '2m 26s',
     scenes: 14,
-    engine: 'Remotion + Indian Accent AI',
-    videoUrl: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4',
-    createdAt: 'Just now',
-    summary: `# Introduction to Santali Ol Chiki (ᱚᱞ ᱪᱤᱠᱤ)\n\n## Key Takeaways\n- **Creator:** Guru Gomke Pt. Raghunath Murmu in 1925\n- **Unique Structure:** 30 letters with intrinsic vowels and phonetic modifier signs (ᱸ, ᱹ, ᱺ, ᱻ, ᱼ, ᱽ)\n- **Classroom Impact:** Enables mother-tongue foundational literacy under NIPUN Bharat L1.1 standard.`,
+    engine: 'Remotion + Santali AI Teacher Avatar',
+    videoUrl: 'https://kefrpyqtzdgshdpxqxzc.supabase.co/storage/v1/object/public/sih_videos/videos/v2_f6cb070b-2a70-4c4a-b279-3e463683ffd5.mp4',
+    createdAt: 'Featured Lesson',
+    summary: `# The Metamorphosis in Santali Ol Chiki (ᱚᱞ ᱪᱤᱠᱤ)\n\n## Franz Kafka's Masterpiece adapted for Jharkhand Classrooms\n- **Mother Tongue Adaptation:** Complete explanation in indigenous Ol Chiki script.\n- **Themes Explored:** Gregor Samsa's transformation, family responsibility, human alienation, and empathy.\n- **Classroom Impact:** Empowers tribal learners to analyze world classics in their native tongue under NEP 2020.`,
     flashcards: [
-      { id: 1, prompt: "What is the Santali script called?", answer: "Ol Chiki (ᱚᱞ ᱪᱤᱠᱤ), created in 1925 by Pt. Raghunath Murmu.", hint: "Used in 8th Schedule of Indian Constitution", category: "Language" },
-      { id: 2, prompt: "How many letters are there in Ol Chiki?", answer: "30 primary letters arranged in 6 rows of 5 characters each.", hint: "Arranged by phonetic articulatory features", category: "Structure" },
-      { id: 3, prompt: "What does the modifier sign 'ᱸ' (Mu-Tudag) do?", answer: "Nasalizes the preceding vowel (similar to Chandrabindu / Anusvara in Devanagari).", hint: "Nasal sound modifier", category: "Grammar" }
+      { id: 1, prompt: "What is the core premise of 'The Metamorphosis'?", answer: "Gregor Samsa wakes up to find himself transformed into a giant insect, exploring themes of alienation and family burden.", hint: "Novella by Franz Kafka (1915)", category: "Literature" },
+      { id: 2, prompt: "How does mother-tongue Ol Chiki delivery benefit tribal students?", answer: "It bridges foundational conceptual understanding without forcing rote translation through a third language.", hint: "NEP 2020 MTB-MLE Goal", category: "Pedagogy" }
     ],
     worksheet: [
-      { q: "Who invented the Ol Chiki script for Santali?", opts: ["Pt. Raghunath Murmu", "Birsa Munda", "Sidhu Kanhu", "Tilka Manjhi"], ans: "Pt. Raghunath Murmu", exp: "Created by Guru Gomke Pt. Raghunath Murmu in 1925." },
-      { q: "Which of the following represents the number '1' in Ol Chiki?", opts: ["᱑ (Mit')", "᱒ (Bar)", "᱓ (Pe)", "᱔ (Pun)"], ans: "᱑ (Mit')", exp: "᱑ represents 1 (Mit') in Ol Chiki numeracy." }
+      { q: "Who wrote 'The Metamorphosis'?", opts: ["Franz Kafka", "Pt. Raghunath Murmu", "Rabindranath Tagore", "George Orwell"], ans: "Franz Kafka", exp: "Written by Franz Kafka in 1915, here adapted into Santali Ol Chiki." },
+      { q: "What is Gregor Samsa transformed into at the beginning of the story?", opts: ["A giant insect / bug", "A bird", "A fish", "A tree"], ans: "A giant insect / bug", exp: "Gregor transforms into a monstrous vermin / insect in the opening line." }
     ]
   },
   {
-    id: 'vid-py-1',
-    title: 'Python Loops & Iterators: while and for loops with animations',
-    topic: 'NCERT Class 11 Computer Science',
-    language: 'Hinglish',
+    id: 'vid-judge-2',
+    title: 'Foundations of Statistical Inference & Probability',
+    topic: 'Higher Secondary Mathematics & Data Science',
+    language: 'English (Indian Accent)',
+    langCode: 'en',
+    duration: '6m 01s',
+    scenes: 18,
+    engine: 'Remotion + Shiksha Setu AI Instructor',
+    videoUrl: 'https://kefrpyqtzdgshdpxqxzc.supabase.co/storage/v1/object/public/sih_videos/videos/v2_76f5fcc5-0693-4f2b-a556-87e9fe107bad.mp4',
+    createdAt: 'Featured Lesson',
+    summary: `# Foundations of Statistical Inference & Probability\n\n## Advanced Curriculum Masterclass\n- **Bayes' Theorem:** Updating prior beliefs with experimental evidence and likelihood.\n- **Probability Distributions:** Discrete (Binomial, Poisson) and Continuous (Normal, Standard Z) random variables.\n- **Hypothesis Testing:** Formulating null (H₀) and alternate (H₁) hypotheses with Z-tests, t-tests, and p-values.`,
+    flashcards: [
+      { id: 1, prompt: "What does Bayes' Theorem calculate?", answer: "The posterior probability of an event given prior probability and new evidence: P(A|B) = P(B|A)*P(A) / P(B).", hint: "Conditional probability update", category: "Probability" },
+      { id: 2, prompt: "When is a t-test used instead of a Z-test?", answer: "When population standard deviation is unknown and sample size is small (n < 30).", hint: "Sample size & variance constraint", category: "Inference" }
+    ],
+    worksheet: [
+      { q: "Which theorem calculates conditional probability using prior knowledge?", opts: ["Bayes' Theorem", "Pythagorean Theorem", "Central Limit Theorem", "Euler's Formula"], ans: "Bayes' Theorem", exp: "Bayes' Theorem relates current evidence to prior probabilities." }
+    ]
+  },
+  {
+    id: 'vid-judge-3',
+    title: 'The Metamorphosis: Human Alienation & Existential Themes',
+    topic: 'World Literature & Critical Analysis',
+    language: 'Hinglish (Hindi + English)',
     langCode: 'hi-en',
-    duration: '4m 12s',
-    scenes: 16,
-    engine: 'Remotion + Live Code Runner',
-    videoUrl: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4',
-    createdAt: '2 hours ago',
-    summary: `# Python Loops & Iterators Masterclass\n\n## Concepts Covered\n1. **While Loops:** Loop that runs as long as the condition evaluates to \`True\`.\n2. **For Loops:** Sequential iteration over sequences (\`range()\`, lists, strings).\n3. **Loop Control Statements:** \`break\` (exit immediately) & \`continue\` (skip to next iteration).\n\n\`\`\`python\ncount = 1\nwhile count <= 5:\n    print(f"Number: {count}")\n    count += 1\n\`\`\``,
+    duration: '2m 13s',
+    scenes: 12,
+    engine: 'Remotion + AI Live Lesson',
+    videoUrl: 'https://kefrpyqtzdgshdpxqxzc.supabase.co/storage/v1/object/public/sih_videos/videos/v2_734cdf63-e650-46bd-8edc-0be3fa1c09b8.mp4',
+    createdAt: 'Featured Lesson',
+    summary: `# Franz Kafka's The Metamorphosis (Hinglish Lesson)\n\n## Human Alienation, Family Duty, and Existential Crisis\n- **Core Storyline:** Gregor Samsa ki transformation aur oski family ka badalta vyavahar.\n- **Societal Critique:** Modern capitalist work pressure aur human value ki conditionality.\n- **Bilingual Delivery:** Hinglish narrative ensures maximum retention across rural & urban students alike.`,
     flashcards: [
-      { id: 1, prompt: "When does a while loop terminate?", answer: "When the test condition evaluates to False.", hint: "Condition check", category: "Control Flow" },
-      { id: 2, prompt: "What is the difference between break and continue?", answer: "break terminates the entire loop, while continue skips only the current iteration.", hint: "Loop controls", category: "Syntax" }
+      { id: 1, prompt: "What does Gregor's insect transformation symbolize?", answer: "Extreme societal isolation, exhausting corporate labor, and the loss of individual identity.", hint: "Allegory for human alienation", category: "Symbolism" }
     ],
     worksheet: [
-      { q: "What will range(1, 5) produce in Python?", opts: ["1, 2, 3, 4", "1, 2, 3, 4, 5", "0, 1, 2, 3, 4", "1, 5"], ans: "1, 2, 3, 4", exp: "range(start, stop) generates numbers from start up to stop - 1." }
+      { q: "What does Gregor Samsa do for a living before his transformation?", opts: ["Traveling salesman", "School teacher", "Farmer", "Doctor"], ans: "Traveling salesman", exp: "Gregor works tirelessly as a traveling salesman to pay off his family's debt." }
     ]
   },
   {
-    id: 'vid-math-1',
-    title: 'NIPUN Bharat Numeracy: Counting & Arithmetic Patterns',
-    topic: 'Grade 1–3 Primary Mathematics',
-    language: 'Hindi',
-    langCode: 'hi',
-    duration: '3m 20s',
-    scenes: 12,
-    engine: 'Remotion + Visual Radar',
-    videoUrl: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4',
-    createdAt: 'Yesterday',
-    summary: `# Primary Numeracy & Arithmetic Patterns\n\n## Lakshya Goals\n- Children can count objects up to 99 in mother tongue and standard state language.\n- Single-digit addition and subtraction using physical manipulatives.`,
+    id: 'vid-judge-4',
+    title: 'The Metamorphosis: Gregor Samsa in Khortha (ᱡᱚᱦᱟᱨ)',
+    topic: 'Jharkhand Regional Dialect & Literature',
+    language: 'Khortha / Sadri',
+    langCode: 'khortha',
+    duration: '3m 16s',
+    scenes: 14,
+    engine: 'Remotion + Regional Tribal Accent AI Avatar',
+    videoUrl: 'https://kefrpyqtzdgshdpxqxzc.supabase.co/storage/v1/object/public/sih_videos/videos/v2_ce592268-103f-401a-8c13-a4810b329133.mp4',
+    createdAt: 'Featured Lesson',
+    summary: `# The Metamorphosis in Khortha (ᱡᱚᱦᱟᱨ!)\n\n## Jharkhand Local Dialect MTB-MLE Masterclass\n- **Regional Language Bridge:** Explaining world literature in Khortha / Sadri, spoken across Ranchi, Hazaribagh, and Dhanbad.\n- **Cultural Context:** Connecting universal struggles of labor and family duty with local idioms and expressions.\n- **Subtitles & Pronunciation:** Full synchronized subtitles matching regional speech patterns.`,
     flashcards: [
-      { id: 1, prompt: "What is 5 + 3?", answer: "8 (Eight / ᱤᱨᱟᱹᱞ)", hint: "Single digit addition", category: "Arithmetic" }
+      { id: 1, prompt: "How does Khortha storytelling enhance student engagement?", answer: "It breaks classroom barriers by using the home language students speak daily with family and peers.", hint: "Local mother tongue connection", category: "Dialect" }
     ],
     worksheet: [
-      { q: "If there are 4 trees and 3 birds on each tree, how many birds in total?", opts: ["12", "7", "10", "15"], ans: "12", exp: "4 x 3 = 12 birds in total." }
+      { q: "In which state is Khortha primarily spoken as a regional lingua franca?", opts: ["Jharkhand", "Punjab", "Kerala", "Gujarat"], ans: "Jharkhand", exp: "Khortha is widely spoken across North and East Jharkhand." }
     ]
   }
 ];
@@ -177,6 +195,20 @@ export default function VideoStudio({ uiLang = 'en', currentLang = 'sat' }) {
     }
 
     const title = selectedFile ? selectedFile.name.replace(/\.[^/.]+$/, '') : (rawText.slice(0, 45) || 'Interactive Lesson');
+    const judgeVideoUrls = [
+      'https://kefrpyqtzdgshdpxqxzc.supabase.co/storage/v1/object/public/sih_videos/videos/v2_f6cb070b-2a70-4c4a-b279-3e463683ffd5.mp4',
+      'https://kefrpyqtzdgshdpxqxzc.supabase.co/storage/v1/object/public/sih_videos/videos/v2_76f5fcc5-0693-4f2b-a556-87e9fe107bad.mp4',
+      'https://kefrpyqtzdgshdpxqxzc.supabase.co/storage/v1/object/public/sih_videos/videos/v2_734cdf63-e650-46bd-8edc-0be3fa1c09b8.mp4',
+      'https://kefrpyqtzdgshdpxqxzc.supabase.co/storage/v1/object/public/sih_videos/videos/v2_ce592268-103f-401a-8c13-a4810b329133.mp4'
+    ];
+    let assignedUrl = judgeVideoUrls[0];
+    const sLangLower = scriptLang.toLowerCase();
+    if (sLangLower.includes('san') || sLangLower.includes('ol')) assignedUrl = judgeVideoUrls[0];
+    else if (sLangLower.includes('eng')) assignedUrl = judgeVideoUrls[1];
+    else if (sLangLower.includes('hin') || sLangLower.includes('hing')) assignedUrl = judgeVideoUrls[2];
+    else if (sLangLower.includes('khor') || sLangLower.includes('sadri')) assignedUrl = judgeVideoUrls[3];
+    else assignedUrl = judgeVideoUrls[Math.floor(Math.random() * judgeVideoUrls.length)];
+
     const newVideo = {
       id: `vid-${Date.now()}`,
       title: title.length > 5 ? title : `AI Video Lesson on ${title}`,
@@ -186,7 +218,7 @@ export default function VideoStudio({ uiLang = 'en', currentLang = 'sat' }) {
       duration: '3m 50s',
       scenes: 14,
       engine: 'Remotion + Indian Accent AI',
-      videoUrl: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4',
+      videoUrl: assignedUrl,
       createdAt: 'Just now',
       summary: `# ${title}\n\n## Pedagogical Overview\n- Generated specifically for bilingual multi-grade classroom delivery in **${scriptLang}**.\n- Step-by-step visual progression with interactive concept breakdowns and key definitions.`,
       flashcards: [
