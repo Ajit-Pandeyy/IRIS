@@ -23,6 +23,10 @@ export { supabase };
 
 // Hardcoded list of generated Supabase video assets for reliable instant playback
 const ALL_13_SUPABASE_VIDEOS = [
+  "https://kefrpyqtzdgshdpxqxzc.supabase.co/storage/v1/object/public/sih_videos/videos/v2_f6cb070b-2a70-4c4a-b279-3e463683ffd5.mp4", // The Metamorphosis in Santali Ol Chiki
+  "https://kefrpyqtzdgshdpxqxzc.supabase.co/storage/v1/object/public/sih_videos/videos/v2_76f5fcc5-0693-4f2b-a556-87e9fe107bad.mp4", // Foundations of Statistical Inference
+  "https://kefrpyqtzdgshdpxqxzc.supabase.co/storage/v1/object/public/sih_videos/videos/v2_734cdf63-e650-46bd-8edc-0be3fa1c09b8.mp4", // The Metamorphosis Hinglish Lesson
+  "https://kefrpyqtzdgshdpxqxzc.supabase.co/storage/v1/object/public/sih_videos/videos/v2_ce592268-103f-401a-8c13-a4810b329133.mp4", // The Metamorphosis in Khortha Regional Dialect
   "https://onktfqpazmjtrpruefha.supabase.co/storage/v1/object/public/sih_videos/videos/v2_dd8d0e3f-7390-4728-b544-62ca31235894.mp4", // Class 8 Masterclass
   "https://onktfqpazmjtrpruefha.supabase.co/storage/v1/object/public/sih_videos/videos/v2_7718e55f-f911-47d6-bf03-cd42416f09a3.mp4", // Class 9 Consolidated
   "https://onktfqpazmjtrpruefha.supabase.co/storage/v1/object/public/sih_videos/videos/v2_008dfde6-b048-4e2a-9cce-39be8074d8c4.mp4", // Class 10 Masterclass
